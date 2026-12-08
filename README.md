@@ -2,9 +2,9 @@
 
 A light theme like warm paper: an off-white ground, dark brown-gray ink, and muted, print-like colors.
 
-![Paper in Coral Terminal](preview.png)
+![Coral Terminal with the Paper theme picked](preview.png)
 
-A theme for [Coral Terminal](https://usecoral.app). The picture is drawn by Coral from these files, with sample agents.
+A theme for [Coral Terminal](https://usecoral.app). A real screenshot of Coral Terminal with the Paper theme picked, with Coral's sample projects.
 
 ## Install
 
